@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Libre Baskerville", serif;
+  --color-brand-50: #fdfcfb;
+  --color-brand-100: #f7f3f0;
+  --color-brand-200: #eee7e0;
+  --color-brand-300: #e0d1c1;
+  --color-brand-400: #cca98e;
+  --color-brand-500: #b8866b;
+  --color-brand-600: #a36a52;
+  --color-brand-700: #895441;
+  --color-brand-800: #714638;
+  --color-brand-900: #5e3b30;
+  --color-brand-950: #321e19;
+}
+
+body {
+  @apply bg-brand-50 text-brand-950 antialiased;
+  direction: rtl;
+}
+
+.markdown-body {
+  @apply text-brand-900 leading-relaxed;
+}
+
+.markdown-body h1, .markdown-body h2, .markdown-body h3 {
+  @apply font-bold text-brand-950 mt-6 mb-4;
+}
+
+.markdown-body p {
+  @apply mb-4;
+}
+
+.markdown-body ul {
+  @apply list-disc list-inside mb-4 space-y-2;
+}
+
+.markdown-body strong {
+  @apply text-brand-800 font-semibold;
+}
